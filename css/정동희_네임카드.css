@@ -1,0 +1,129 @@
+body {
+  background: #ffffff;
+  font-family: "Malgun Gothic", "Apple Gothic";
+  color: #222;
+  line-height: 1.5;
+}
+
+.page {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  grid-template-rows: auto 1fr auto;
+  grid-template-areas:
+    "header header"
+    "nav main"
+    "footer footer";
+  min-height: 100dvh; /* 주소창의 높이를 포함한 화면 크기*/
+  gap: 10px;
+}
+.p-header {
+  grid-area: header;
+}
+.p-nav {
+  grid-area: nav;
+}
+.p-main {
+  grid-area: main;
+  display: grid;
+  grid-template-columns: auto;
+  grid-template-rows: auto auto auto auto auto auto auto;
+  grid-template-areas:
+    "about"
+    "intro"
+    "interests"
+    "hobby"
+    "pets"
+    "phone"
+    "talk";
+  gap: 10px;
+}
+.p-main section {
+  background: #d3e4cd;
+  padding: 1rem;
+  border-radius: 10px;
+}
+#about {
+  grid-area: about;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+}
+#intro {
+  grid-area: intro;
+}
+#interests {
+  grid-area: interests;
+}
+#hobby {
+  grid-area: hobby;
+}
+#pets {
+  grid-area: pets;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+}
+#phone {
+  grid-area: phone;
+}
+#talk {
+  grid-area: talk;
+}
+
+.p-footer {
+  grid-area: footer;
+}
+.page > * {
+  background: #f5efe6;
+  padding: 10px;
+  border: 3px solid #b0a695;
+  border-radius: 10px;
+}
+nav a {
+  color: black;
+  text-decoration: none;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+.card-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.card {
+  flex: 1 1 100px;
+  /* border: 1px solid ; */
+  border-radius: 10px;
+  background: #99a799;
+  text-align: center;
+  color: #285430;
+}
+
+.explain {
+  background: #99a799;
+  width: min(100%, 300px);
+  padding: 10px;
+  border-radius: 10px;
+  text-align: left;
+  color: #285430;
+}
+
+.btn {
+  border: #285430;
+  border-radius: 10px;
+  background-color: #d3e4cd;
+  color: #285430;
+  padding: 1px 10px;
+}
+
+.room {
+  border: 1px solid #222;
+  border-radius: 10px;
+  background-color: #99a799;
+  color: #222;
+  padding: 9px 20px;
+}
